@@ -32,7 +32,7 @@ Set-StrictMode -Version 2.0
 $ErrorActionPreference = 'Stop'
 
 $script:AppName      = 'MailCraft-OutlookMigration'
-$script:AppVersion   = '1.3.0'
+$script:AppVersion   = '1.4.0'
 $script:WorkDir      = Join-Path $env:LOCALAPPDATA $script:AppName
 $script:AccountsGuid = '9375CFF0413111d3B88A00104B2A6676'
 
@@ -56,7 +56,7 @@ $script:SecurityValues = @('tls', 'starttls', 'none')
 
 $script:Strings = @{
     en = @{
-        'title'            = 'Outlook → MailCraft Migration Assistant {0}'
+        'title'            = 'MailMule {0} - Outlook → MailCraft migration assistant'
         'lbl.profile'      = 'Outlook profile:'
         'lbl.cli'          = 'mailcraft-cli.exe:'
         'lbl.data'         = 'MailCraft data folder:'
@@ -165,7 +165,7 @@ $script:Strings = @{
         'b.import.done'    = '{0} accounts added, {1} errors.\n\nNow start MailCraft and enter the password for each account.'
     }
     de = @{
-        'title'            = 'Outlook → MailCraft Migrationsassistent {0}'
+        'title'            = 'MailMule {0} - Outlook → MailCraft Migrationsassistent'
         'lbl.profile'      = 'Outlook-Profil:'
         'lbl.cli'          = 'mailcraft-cli.exe:'
         'lbl.data'         = 'MailCraft-Datenordner:'
@@ -854,6 +854,16 @@ function Show-MigrationGui {
     $font = New-Object System.Drawing.Font('Segoe UI', 9)
     $form = New-Object System.Windows.Forms.Form
     $form.Font = $font
+    # Window icon from the logo, when the picture is there. The tool works the same without it.
+    $logoPath = Join-Path (Join-Path $PSScriptRoot 'docs') 'mailmule.png'
+    if (Test-Path -LiteralPath $logoPath) {
+        try {
+            $logo = [System.Drawing.Image]::FromFile($logoPath)
+            $small = New-Object System.Drawing.Bitmap($logo, 64, 64)
+            $form.Icon = [System.Drawing.Icon]::FromHandle($small.GetHicon())
+            $logo.Dispose()
+        } catch { }
+    }
     $form.AutoScaleMode = [System.Windows.Forms.AutoScaleMode]::Dpi
     $form.StartPosition = 'CenterScreen'
     $form.Size = New-Object System.Drawing.Size(1280, 760)

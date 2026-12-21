@@ -1,4 +1,4 @@
-# Outlook → MailCraft Migrationsassistent
+# 🫏 MailMule – Outlook → MailCraft Migrationsassistent
 
 Liest die Konten eines klassischen Outlook-Profils aus (nur lesend) und legt die angehakten
 Konten in MailCraft an – ohne Passwörter. MailCraft fragt das Passwort beim nächsten Start selbst ab.

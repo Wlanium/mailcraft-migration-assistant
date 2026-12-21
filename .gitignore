@@ -4,3 +4,6 @@ CLAUDE-*.md
 # Exports written by the tool while trying it out
 mailcraft-migration.json
 mailcraft-migration.csv
+
+# Original of the logo; the project uses docs/mailmule.png
+/MailMule mit zwei Briefumschlag-Satteltaschen.png
