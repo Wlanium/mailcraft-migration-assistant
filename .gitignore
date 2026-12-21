@@ -1,0 +1,6 @@
+# Private development brief, not part of the project
+CLAUDE-*.md
+
+# Exports written by the tool while trying it out
+mailcraft-migration.json
+mailcraft-migration.csv
