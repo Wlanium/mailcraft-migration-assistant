@@ -1,11 +1,11 @@
 ﻿#requires -Version 5.1
-# Tests for MailCraft-OutlookMigration.ps1. No Pester needed, runs under Windows PowerShell 5.1:
+# Tests for MailMule.ps1. No Pester needed, runs under Windows PowerShell 5.1:
 #   powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tests\Run-Tests.ps1
 # Writes nothing to the Outlook registry and nothing to the real MailCraft data folder.
 # The CLI tests work in a fresh folder under %TEMP% and are skipped when mailcraft-cli.exe is missing.
 
 $ErrorActionPreference = 'Stop'
-$main = Join-Path (Split-Path -Parent $PSScriptRoot) 'MailCraft-OutlookMigration.ps1'
+$main = Join-Path (Split-Path -Parent $PSScriptRoot) 'MailMule.ps1'
 . $main -NoGui -Language en
 
 $script:Pass = 0; $script:Fail = 0

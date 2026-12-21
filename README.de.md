@@ -13,7 +13,7 @@ Windows steckt; keine Adminrechte, keine Zusatzpakete. Oberfläche auf Deutsch u
 Doppelklick auf `Start.cmd`, oder:
 
 ```
-powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File .\MailCraft-OutlookMigration.ps1
+powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File .\MailMule.ps1
 ```
 
 Die Sprache richtet sich nach Windows. Umschalten oben rechts, oder mit `-Language de` /
@@ -46,7 +46,7 @@ Die Sprache richtet sich nach Windows. Umschalten oben rechts, oder mit `-Langua
 - Läuft MailCraft, wird der Import verweigert.
 - Vor dem ersten neuen Konto wird die Kontenliste gesichert.
 
-Sicherungen und Protokoll liegen unter `%LOCALAPPDATA%\MailCraft-OutlookMigration\`.
+Sicherungen und Protokoll liegen unter `%LOCALAPPDATA%\MailMule\`.
 Rückgängig machen: Konto in MailCraft unter File › Accounts entfernen.
 
 Feld-Zuordnung, Tests und Einschränkungen stehen in der englischen [README.md](README.md).

@@ -59,7 +59,7 @@ Preview: 4 selected → 4 will be added (1 with a note), 0 skipped, 0 not import
 Download or clone the repository, then double-click `Start.cmd`, or:
 
 ```
-powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File .\MailCraft-OutlookMigration.ps1
+powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File .\MailMule.ps1
 ```
 
 | Option | What it does |
@@ -108,7 +108,7 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File .\MailCraft-Outlook
   table by hand.
 - While MailCraft is running the import is refused.
 
-Backups and the log are in `%LOCALAPPDATA%\MailCraft-OutlookMigration\` (`backups\`, `logs\`).
+Backups and the log are in `%LOCALAPPDATA%\MailMule\` (`backups\`, `logs\`).
 To undo: remove the account in MailCraft under File › Accounts.
 
 ## 💡 Limits

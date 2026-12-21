@@ -5,8 +5,8 @@
   (read-only) and adds the selected IMAP accounts to MailCraft without passwords.
 
 .DESCRIPTION
-  Start the GUI:    powershell.exe -STA -ExecutionPolicy Bypass -File .\MailCraft-OutlookMigration.ps1
-  Functions only:   . .\MailCraft-OutlookMigration.ps1 -NoGui      (for tests)
+  Start the GUI:    powershell.exe -STA -ExecutionPolicy Bypass -File .\MailMule.ps1
+  Functions only:   . .\MailMule.ps1 -NoGui      (for tests)
 
   Only the registry values listed in $script:AllowedValues are ever read. Passwords, tokens and
   entry IDs are never read. Accounts are created through the official engine command
@@ -31,7 +31,7 @@ param(
 Set-StrictMode -Version 2.0
 $ErrorActionPreference = 'Stop'
 
-$script:AppName      = 'MailCraft-OutlookMigration'
+$script:AppName      = 'MailMule'
 $script:AppVersion   = '1.4.0'
 $script:WorkDir      = Join-Path $env:LOCALAPPDATA $script:AppName
 $script:AccountsGuid = '9375CFF0413111d3B88A00104B2A6676'
